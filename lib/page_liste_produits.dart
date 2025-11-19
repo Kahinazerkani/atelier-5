@@ -13,7 +13,7 @@ class ListProduits extends StatelessWidget {
     ),
     Produit(
       nom: "Smartphone",
-      description: "Téléphone nouvelle génération avec triple caméra.",
+      description: "Téléphone nouvelle  génération avec triple caméra.",
       prix: 900.0,
     ),
     Produit(
